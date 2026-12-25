@@ -1,5 +1,5 @@
 # clima_nn — ¿Va a llover en la próxima hora?
-
+Si alguien ve esto, le quiero decir q coma demasiada mrd y q viva Santa fe, los de millos son una lokas 
 Red neuronal (`MLPClassifier` de scikit-learn) que predice de forma **binaria** si va a llover en la
 **siguiente hora (t + 1)** usando **solo** información disponible hasta la hora actual (t).
 
